@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"E:/WHU/Kinding_Plan/StudyTogether/Report.md\":*)",
+      "Bash(python3 __append.py)"
+    ]
+  }
+}

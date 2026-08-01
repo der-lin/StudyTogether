@@ -1,0 +1,46 @@
+.section-title {
+  font-size: 32rpx;
+  font-weight: 700;
+  margin-bottom: 12rpx;
+}
+.room-header .desc {
+  margin-top: 16rpx;
+}
+.timer-card {
+  text-align: center;
+}
+.timer {
+  font-size: 64rpx;
+  font-weight: 800;
+  color: #2f80ed;
+  margin: 32rpx 0;
+}
+.member-main {
+  flex: 1;
+}
+.small {
+  margin-left: 10rpx;
+}
+.mini-btn {
+  background: #eef4ff;
+  color: #2f80ed;
+}
+.message-text {
+  margin-top: 12rpx;
+  line-height: 1.7;
+}
+.goal-status {
+  margin-top: 16rpx;
+}
+.goal-status .mini-btn {
+  margin-right: 12rpx;
+}
+.btn-cancel {
+  background: #fef0ef;
+  color: #f04438;
+}
+.btn-danger-outline {
+  background: #fff;
+  color: #f04438;
+  border: 1rpx solid #f04438;
+}

@@ -1,0 +1,10 @@
+.login-page {
+  padding-top: 120rpx;
+}
+.hero-card {
+  background: linear-gradient(135deg, #2f80ed, #56ccf2);
+  color: #fff;
+}
+.hero-card .subtitle {
+  color: rgba(255,255,255,.86);
+}

@@ -1,0 +1,20 @@
+<view class="container">
+  <view class="card">
+    <view class="title">我的收藏房间</view>
+    <view class="subtitle">收藏常用自习房间，方便下次快速进入。</view>
+  </view>
+
+  <view class="card" wx:if="{{rooms.length === 0}}">
+    <view class="subtitle">暂无收藏房间。</view>
+  </view>
+
+  <block wx:for="{{rooms}}" wx:key="_id">
+    <view class="card" bindtap="goRoom" data-roomid="{{item._id}}">
+      <view class="row between">
+        <view class="section-title">{{item.roomName}}</view>
+        <view class="badge">{{item.roomCode}}</view>
+      </view>
+      <view class="subtitle">{{item.description || '暂无简介'}}</view>
+    </view>
+  </block>
+</view>

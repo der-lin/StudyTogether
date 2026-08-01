@@ -1,0 +1,32 @@
+.rank-card {
+  display: flex;
+  align-items: center;
+}
+.rank-number {
+  width: 60rpx;
+  height: 60rpx;
+  border-radius: 50%;
+  background: #2f80ed;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  margin-right: 18rpx;
+}
+.rank-main {
+  flex: 1;
+}
+.avatar-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28rpx;
+  color: #fff;
+  background: #2f80ed;
+  flex-shrink: 0;
+}
+.section-title {
+  font-size: 32rpx;
+  font-weight: 700;
+}

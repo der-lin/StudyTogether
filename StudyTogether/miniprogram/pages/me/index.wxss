@@ -1,0 +1,127 @@
+.me-page {
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+.me-header {
+  padding: 32rpx 32rpx 28rpx;
+  background: linear-gradient(135deg, #2f80ed 0%, #21c55d 100%);
+  border-bottom-left-radius: 36rpx;
+  border-bottom-right-radius: 36rpx;
+  color: #fff;
+}
+
+.me-header-main {
+  display: flex;
+  align-items: center;
+}
+
+.me-avatar {
+  width: 110rpx;
+  height: 110rpx;
+  border-radius: 30rpx;
+  background: rgba(255, 255, 255, 0.25);
+  margin-right: 22rpx;
+}
+
+.me-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.me-name {
+  font-size: 40rpx;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.me-sub {
+  font-size: 24rpx;
+  opacity: 0.86;
+  margin-top: 8rpx;
+}
+
+.me-edit-btn {
+  background: rgba(255, 255, 255, 0.20);
+  color: #fff;
+  border-radius: 999rpx;
+  padding: 0 20rpx;
+  border: 1rpx solid rgba(255, 255, 255, 0.38);
+}
+
+.me-edit-panel {
+  margin-top: 22rpx;
+  padding: 22rpx;
+  border-radius: 24rpx;
+  background: rgba(255, 255, 255, 0.18);
+  border: 1rpx solid rgba(255, 255, 255, 0.28);
+}
+
+.me-input {
+  background: rgba(255, 255, 255, 0.95);
+  color: #111827;
+}
+
+.me-stats {
+  display: flex;
+}
+
+.me-stat {
+  flex: 1;
+  background: #f7faff;
+  border-radius: 20rpx;
+  padding: 20rpx;
+}
+
+.me-stat + .me-stat {
+  margin-left: 20rpx;
+}
+
+.me-stat-k {
+  font-size: 24rpx;
+  color: #6b7280;
+}
+
+.me-stat-v {
+  margin-top: 10rpx;
+  font-size: 34rpx;
+  font-weight: 800;
+  color: #111827;
+}
+
+.me-room {
+  padding: 22rpx 0;
+  border-bottom: 1rpx solid #edf0f5;
+}
+
+.me-room:last-child {
+  border-bottom: none;
+}
+
+.me-room-name {
+  font-weight: 700;
+  max-width: 420rpx;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.me-bar {
+  height: 14rpx;
+  border-radius: 999rpx;
+  background: #edf0f5;
+  overflow: hidden;
+  margin-top: 14rpx;
+}
+
+.me-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #2f80ed 0%, #21c55d 100%);
+  border-radius: 999rpx;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: 700;
+  margin-bottom: 12rpx;
+}

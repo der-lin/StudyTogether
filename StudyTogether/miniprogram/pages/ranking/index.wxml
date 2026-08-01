@@ -1,0 +1,22 @@
+<view class="container">
+  <view class="card">
+    <view class="title">学习排行榜</view>
+    <view class="subtitle">按当前房间内累计学习时间排序，用户退出不会清空历史累计。</view>
+  </view>
+
+  <view class="card" wx:if="{{ranking.length === 0}}">
+    <view class="subtitle">暂无排行数据。</view>
+  </view>
+
+  <block wx:for="{{ranking}}" wx:key="openid">
+    <view class="card rank-card">
+      <view class="rank-number">{{index + 1}}</view>
+      <image wx:if="{{item.avatarUrl}}" class="avatar" src="{{item.avatarUrl}}" mode="aspectFill" />
+	      <view wx:else class="avatar avatar-placeholder">{{item.nickName ? item.nickName[0] : '?'}}</view>
+      <view class="rank-main">
+        <view class="section-title">{{item.nickName || '自习用户'}}</view>
+        <view class="muted">累计学习：{{item.totalSecondsText}}</view>
+      </view>
+    </view>
+  </block>
+</view>

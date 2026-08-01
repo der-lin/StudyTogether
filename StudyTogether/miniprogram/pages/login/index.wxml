@@ -1,0 +1,12 @@
+<view class="container login-page">
+  <view class="card hero-card">
+    <view class="title">StudyTogether</view>
+    <view class="subtitle">一起自习小房间：创建房间、设置目标、学习计时、房间留言与学习排行榜。</view>
+  </view>
+
+  <view class="card">
+    <button class="btn" bindtap="onLogin">微信登录</button>
+    <button class="btn btn-secondary" bindtap="onDemoLogin">使用默认资料调试</button>
+    <view class="subtitle">首次登录会在 users 集合中创建用户记录，之后会更新最近登录时间。</view>
+  </view>
+</view>

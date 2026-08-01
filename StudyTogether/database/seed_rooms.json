@@ -1,0 +1,11 @@
+[
+  {
+    "roomCode": "123456",
+    "roomName": "数据库实验自习室",
+    "description": "一起完成数据库实验四",
+    "ownerOpenid": "demo_openid",
+    "status": "active",
+    "createdAt": 1710000000000,
+    "updatedAt": 1710000000000
+  }
+]
